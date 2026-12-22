@@ -1,10 +1,8 @@
 # Detection of viral sequences at single-cell resolution identifies novel viruses associated with host gene expression changes
 
-This repository contains data, code, and figures generated for the manuscript:
-```
-Laura Luebbert, Delaney K Sullivan, Maria Carilli, Kristján Eldjárn Hjörleifsson, Alexander Viloria Winnett, Tara Chari, Lior Pachter. Detection of viral sequences at single-cell resolution identifies novel viruses associated with host gene expression changes. Nat Biotechnol (2025). doi: https://doi.org/10.1038/s41587-025-02614-y
-```
-Read the manuscript here: [https://www.nature.com/articles/s41587-025-02614-y](https://www.nature.com/articles/s41587-025-02614-y)
+This repository contains the data, code, and figures for the [published paper](https://doi.org/10.1038/s41587-025-02614-y) by Laura Luebbert, Delaney K. Sullivan, Maria Carilli, Kristján Eldjárn Hjörleifsson, Alexander Viloria Winnett, Tara Chari, and Lior Pachter, *Nature Biotechnology* **44**, 100–109 (2026), published online April 22, 2025.
+
+Corrections to the results in the publication are [here](corrections/README.md).
 
 > 💡 **General tutorials with example data can be found on the [kallisto bustools](https://kallisto.readthedocs.io/en/latest/) website:**  
 > - [Detecting viral sequences in bulk RNA sequencing data](https://kallisto.readthedocs.io/en/latest/translated/notebooks/virus_detection_bulk.html)  
