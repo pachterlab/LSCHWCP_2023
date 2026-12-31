@@ -38,4 +38,8 @@ The models without these covariates avoided the mismatch. In [Figure 6c](Fig_6bc
 
 Files from the refit: [Fig_6bc.csv](Fig_6bc.csv) and [Extended_Data_Fig_9a.csv](Extended_Data_Fig_9a.csv) (both carry archived and refit rows), [Extended_Data_Fig_10b.csv](Extended_Data_Fig_10b.csv) (refit columns added), [refit_logreg_hv_gene_weights.csv](refit_logreg_hv_gene_weights.csv), [refit_logreg_all_gene_weights.csv](refit_logreg_all_gene_weights.csv), [Fig_6c_refit.pdf](Fig_6c_refit.pdf), [Extended_Data_Fig_10a_refit.pdf](Extended_Data_Fig_10a_refit.pdf) and [Extended_Data_Fig_10b_refit.pdf](Extended_Data_Fig_10b_refit.pdf). Every other file in this folder is derived from the archived record alone.
 
+### Detailed error descriptions
+
+`Notebooks/Figure_8/Figure_8bc/logisticRegression.py` line 289 selects the covariate rows with a boolean mask, which returns them in the original matrix order, while line 277 stacks the gene block positives-first. In `plot_logistic_regression_results.ipynb` cell 44, `results_dict['weights'][ind, :num_genes]` takes column 0, the intercept (written at lines 441-443), in place of the last gene, shifting every label by one; it should read `[ind, 1:num_genes + 1]`. [logisticRegression_refit.py](logisticRegression_refit.py) is the script used for the refit, with both corrected and marked `CORRECTION`.
+
 [Reproduce the figures and tables](corrections.ipynb) · [Verify the archived records](archive_check.py)
